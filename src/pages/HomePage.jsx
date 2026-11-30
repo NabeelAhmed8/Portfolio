@@ -10,6 +10,7 @@ import {
   User,
 } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa6';
+import MetricsStrip from '../components/MetricsStrip';
 
 export default function HomePage() {
   const directorySections = [
@@ -48,18 +49,6 @@ export default function HomePage() {
       desc: 'Direct email dispatch, WhatsApp, and commission brief channels.',
       icon: Mail,
     },
-  ];
-
-  const startYear = 2025;
-  const currentYear = new Date().getFullYear();
-  const expYears = Math.max(1, currentYear - startYear);
-  const expLabel = `${expYears}+ Year${expYears > 1 ? 's' : ''} (2025 — Present)`;
-
-  const highlights = [
-    { label: 'Specialty', value: 'Full Stack Web Developer' },
-    { label: 'Location', value: 'Multan, Pakistan (Remote)' },
-    { label: 'Experience', value: expLabel },
-    { label: 'Focus', value: 'React, Laravel, Tailwind & DBs' },
   ];
 
   return (
@@ -108,22 +97,8 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Minimalist Metrics Strip */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-20">
-          {highlights.map((item, idx) => (
-            <div
-              key={idx}
-              className="p-4 sm:p-5 rounded-2xl border border-white/6 bg-zinc-900/30 backdrop-blur-xs hover:border-white/12 transition-colors"
-            >
-              <div className="text-[11px] font-mono text-zinc-500 uppercase tracking-wider mb-1">
-                {item.label}
-              </div>
-              <div className="text-sm sm:text-base font-semibold text-zinc-200">
-                {item.value}
-              </div>
-            </div>
-          ))}
-        </div>
+        {/* Dynamic & Responsive Metrics Strip */}
+        <MetricsStrip />
 
         {/* Directory Navigator */}
         <div className="space-y-6">

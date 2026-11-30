@@ -112,17 +112,22 @@ export default function AboutPage() {
                 <Award className="w-4 h-4 text-zinc-500" />
               </div>
 
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 items-stretch">
                 {metrics.map((m, idx) => (
-                  <div key={idx} className="p-3.5 rounded-xl bg-zinc-900/50 border border-white/4">
-                    <div className="text-2xl sm:text-3xl font-bold text-zinc-100">
+                  <div
+                    key={idx}
+                    className="p-4 rounded-xl bg-zinc-900/50 border border-white/[0.05] hover:border-white/[0.12] transition-colors flex flex-col justify-between h-full min-h-[96px]"
+                  >
+                    <div className="text-2xl sm:text-3xl font-bold text-zinc-100 tracking-tight">
                       {m.number}
                     </div>
-                    <div className="text-xs font-medium text-zinc-300 mt-1">
-                      {m.label}
-                    </div>
-                    <div className="text-[11px] text-zinc-500 mt-0.5">
-                      {m.sub}
+                    <div className="mt-2">
+                      <div className="text-xs font-medium text-zinc-200">
+                        {m.label}
+                      </div>
+                      <div className="text-[11px] text-zinc-500 mt-0.5">
+                        {m.sub}
+                      </div>
                     </div>
                   </div>
                 ))}
