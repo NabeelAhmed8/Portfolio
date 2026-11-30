@@ -4,7 +4,7 @@ export const defaultExperiences = [
     role: "Full Stack Web Developer",
     category: "dev",
     company: "Freelance / Independent Full Stack Developer",
-    period: "2025 — Present",
+    period: "2026 — Present",
     location: "Multan, Pakistan / Remote",
     points: [
       "Engineered end-to-end responsive web applications using HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, React, and React Vite.",

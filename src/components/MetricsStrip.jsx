@@ -4,7 +4,7 @@ import { defaultProjects } from '../data/projectsData';
 
 export default function MetricsStrip() {
   const metrics = useMemo(() => {
-    const startYear = 2025;
+    const startYear = 2026;
     const currentYear = new Date().getFullYear();
     const expYears = Math.max(1, currentYear - startYear);
     const totalProjects = defaultProjects?.length || 2;
@@ -21,7 +21,7 @@ export default function MetricsStrip() {
         code: '02',
         label: 'Experience',
         value: `${expYears}+ Year${expYears > 1 ? 's' : ''} Active`,
-        sub: '2025 — Present (Continuous)',
+        sub: '2026 — Present (Continuous)',
         icon: Briefcase,
       },
       {

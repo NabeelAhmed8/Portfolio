@@ -20,13 +20,13 @@ export default function AboutPage() {
     },
   ];
 
-  const startYear = 2025;
+  const startYear = 2026;
   const currentYear = new Date().getFullYear();
   const expYears = Math.max(1, currentYear - startYear);
   const expFormatted = `${expYears}+ Year${expYears > 1 ? 's' : ''}`;
 
   const metrics = [
-    { number: expFormatted, label: 'Experience', sub: '2025 — Present' },
+    { number: expFormatted, label: 'Experience', sub: '2027 — Present' },
     { number: '10+', label: 'Core Technologies', sub: 'React, Laravel, Node, DBs' },
     { number: '100%', label: 'Responsive Layouts', sub: 'Mobile-first fluid design' },
     { number: '<24h', label: 'Response Window', sub: 'Prompt direct communication' },
